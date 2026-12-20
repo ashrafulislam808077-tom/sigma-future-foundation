@@ -1,0 +1,1162 @@
+{
+  "members": [
+    {
+      "id": "202401",
+      "name": "Mahmudul Hassan Fahad",
+      "bloodGroup": "",
+      "password": "fahad9090",
+      "role": "ADMIN",
+      "phone": "01700000000",
+      "email": "sigmafuturefoundation@gmail.com",
+      "zone": "Mymensingh Sadar",
+      "address": "Mymensingh City Corporation, Mymensingh Sadar",
+      "openingPaid": 0,
+      "due": 0,
+      "nominees": [
+        {
+          "name": "vvvvv",
+          "relation": "hhhh",
+          "nid": "",
+          "percentage": 100
+        }
+      ],
+      "division": "Mymensingh Sadar"
+    }
+  ],
+  "committees": [],
+  "payments": [
+    {
+      "id": "PAY-2026-000001",
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "paymentType": "Monthly",
+      "paymentMonth": "December 2026",
+      "advanceMonthsCount": null,
+      "advanceMonthsList": "",
+      "amount": 50000,
+      "receivedBy": "Bank Account",
+      "notes": "",
+      "slipDate": "2026-11-24",
+      "slipFile": null,
+      "status": "PENDING",
+      "submittedBy": "Mahmudul Hassan Fahad",
+      "submittedAt": "24/11/2026, 21:41:43"
+    }
+  ],
+  "expenses": [],
+  "notices": [],
+  "loginLogs": [
+    {
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "Mymensingh Sadar",
+      "role": "ADMIN",
+      "loginTime": "24/11/2026, 21:39:30"
+    },
+    {
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "Mymensingh Sadar",
+      "role": "ADMIN",
+      "loginTime": "24/11/2026, 19:36:00"
+    },
+    {
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "N/A",
+      "role": "ADMIN",
+      "loginTime": "24/11/2026, 18:57:11"
+    },
+    {
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "N/A",
+      "role": "ADMIN",
+      "loginTime": "24/11/2026, 18:51:30"
+    },
+    {
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "N/A",
+      "role": "ADMIN",
+      "loginTime": "24/11/2026, 18:48:33"
+    },
+    {
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "N/A",
+      "role": "ADMIN",
+      "loginTime": "24/11/2026, 18:33:43"
+    },
+    {
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "N/A",
+      "role": "ADMIN",
+      "loginTime": "24/11/2026, 18:22:44"
+    },
+    {
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "N/A",
+      "role": "ADMIN",
+      "loginTime": "24/11/2026, 18:19:49"
+    },
+    {
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "zone": "Mymensingh Sadar",
+      "role": "ADMIN",
+      "loginTime": "24/11/2026, 18:12:17"
+    },
+    {
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "zone": "Mymensingh Sadar",
+      "role": "ADMIN",
+      "loginTime": "24/11/2026, 17:30:10"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "LOG-1795534903668-976",
+      "actionType": "RECORD_PAYMENT",
+      "details": "Recorded Monthly payment PAY-2026-000001 of ৳50000 for Mahmudul Hassan Fahad (202401) [December 2026].",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Payment ID": "PAY-2026-000001",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Payment Type": "Monthly",
+        "Amount": "৳ 50000",
+        "Receiver": "Bank Account",
+        "Date": "2026-11-24",
+        "Payment Month": "December 2026"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 21:41:43"
+    },
+    {
+      "id": "LOG-1795534771058-20",
+      "actionType": "LOGIN",
+      "details": "Mahmudul Hassan Fahad (202401) logged into Admin Portal.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad",
+        "Role": "ADMIN",
+        "division": "Mymensingh Sadar"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 21:39:31"
+    },
+    {
+      "id": "LOG-1795527731026-752",
+      "actionType": "UPDATE_MEMBER",
+      "details": "Updated member Mahmudul Hassan Fahad (202401) [Phone: 01700000000, Blood: -] — 2 field(s) modified.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "Opening Balance",
+          "before": "15000",
+          "after": "0"
+        },
+        {
+          "field": "Due",
+          "before": "1500",
+          "after": "0"
+        }
+      ],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad"
+      },
+      "snapshot": {
+        "kind": "MEMBER_EDIT",
+        "data": {
+          "id": "202401",
+          "name": "Mahmudul Hassan Fahad",
+          "bloodGroup": "",
+          "password": "fahad9090",
+          "role": "ADMIN",
+          "phone": "01700000000",
+          "email": "sigmafuturefoundation@gmail.com",
+          "zone": "Mymensingh Sadar",
+          "address": "Mymensingh City Corporation, Mymensingh Sadar",
+          "openingPaid": 15000,
+          "due": 1500,
+          "nominees": [
+            {
+              "name": "vvvvv",
+              "relation": "hhhh",
+              "nid": "",
+              "percentage": 100
+            }
+          ],
+          "division": "Mymensingh Sadar"
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 19:42:11"
+    },
+    {
+      "id": "LOG-1795527707948-118",
+      "actionType": "DELETE_PAYMENT",
+      "details": "Deleted Monthly payment log PAY-2026-000001 (Mahmudul Hassan Fahad, ৳1500).",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Deleted Payment ID": "PAY-2026-000001",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Type": "Monthly",
+        "Amount": "৳ 1500",
+        "Status": "APPROVED"
+      },
+      "snapshot": {
+        "kind": "PAYMENT_DELETE",
+        "data": {
+          "id": "PAY-2026-000001",
+          "memberId": "202401",
+          "memberName": "Mahmudul Hassan Fahad",
+          "paymentType": "Monthly",
+          "paymentMonth": "November 2026",
+          "advanceMonthsCount": null,
+          "advanceMonthsList": "",
+          "amount": 1500,
+          "receivedBy": "Bank Account",
+          "notes": "",
+          "slipDate": "2026-11-24",
+          "slipFile": null,
+          "status": "APPROVED",
+          "submittedBy": "Mahmudul Hassan Fahad",
+          "submittedAt": "24/11/2026, 19:38:58"
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 19:41:47"
+    },
+    {
+      "id": "LOG-1795527703551-673",
+      "actionType": "DELETE_PAYMENT",
+      "details": "Deleted Advance payment log PAY-2026-000002 (Mahmudul Hassan Fahad, ৳1500).",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Deleted Payment ID": "PAY-2026-000002",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Type": "Advance",
+        "Amount": "৳ 1500",
+        "Status": "APPROVED"
+      },
+      "snapshot": {
+        "kind": "PAYMENT_DELETE",
+        "data": {
+          "id": "PAY-2026-000002",
+          "memberId": "202401",
+          "memberName": "Mahmudul Hassan Fahad",
+          "paymentType": "Advance",
+          "paymentMonth": "",
+          "advanceMonthsCount": 1,
+          "advanceMonthsList": "dec",
+          "amount": 1500,
+          "receivedBy": "Director of Finance",
+          "notes": "",
+          "slipDate": "2026-11-24",
+          "slipFile": null,
+          "status": "APPROVED",
+          "submittedBy": "Mahmudul Hassan Fahad",
+          "submittedAt": "24/11/2026, 19:39:35"
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 19:41:43"
+    },
+    {
+      "id": "LOG-1795527660013-432",
+      "actionType": "PAYMENT_STATUS",
+      "details": "Marked Monthly payment PAY-2026-000001 (Mahmudul Hassan Fahad) as APPROVED.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "Status",
+          "before": "PENDING",
+          "after": "APPROVED"
+        },
+        {
+          "field": "Member Due",
+          "before": "৳ 1500",
+          "after": "৳ 0"
+        }
+      ],
+      "meta": {
+        "Payment ID": "PAY-2026-000001",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Type": "Monthly",
+        "Amount": "৳ 1500"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 19:41:00"
+    },
+    {
+      "id": "LOG-1795527655088-976",
+      "actionType": "PAYMENT_STATUS",
+      "details": "Marked Advance payment PAY-2026-000002 (Mahmudul Hassan Fahad) as APPROVED.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "Status",
+          "before": "PENDING",
+          "after": "APPROVED"
+        }
+      ],
+      "meta": {
+        "Payment ID": "PAY-2026-000002",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Type": "Advance",
+        "Amount": "৳ 1500"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 19:40:55"
+    },
+    {
+      "id": "LOG-1795527575189-66",
+      "actionType": "RECORD_ADVANCE",
+      "details": "Recorded Advance payment PAY-2026-000002 of ৳1500 for Mahmudul Hassan Fahad (202401) [1m: dec].",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Payment ID": "PAY-2026-000002",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Payment Type": "Advance",
+        "Amount": "৳ 1500",
+        "Receiver": "Director of Finance",
+        "Date": "2026-11-24",
+        "Advance Months": "1 Month(s)",
+        "Which Months": "dec"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 19:39:35"
+    },
+    {
+      "id": "LOG-1795527538490-848",
+      "actionType": "RECORD_PAYMENT",
+      "details": "Recorded Monthly payment PAY-2026-000001 of ৳1500 for Mahmudul Hassan Fahad (202401) [November 2026].",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Payment ID": "PAY-2026-000001",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Payment Type": "Monthly",
+        "Amount": "৳ 1500",
+        "Receiver": "Bank Account",
+        "Date": "2026-11-24",
+        "Payment Month": "November 2026"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 19:38:58"
+    },
+    {
+      "id": "LOG-1795527505524-30",
+      "actionType": "UPDATE_MEMBER",
+      "details": "Updated member Mahmudul Hassan Fahad (202401) [Phone: 01700000000, Blood: -] — 1 field(s) modified.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "Due",
+          "before": "0",
+          "after": "1500"
+        }
+      ],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad"
+      },
+      "snapshot": {
+        "kind": "MEMBER_EDIT",
+        "data": {
+          "id": "202401",
+          "name": "Mahmudul Hassan Fahad",
+          "bloodGroup": "",
+          "password": "fahad9090",
+          "role": "ADMIN",
+          "phone": "01700000000",
+          "email": "sigmafuturefoundation@gmail.com",
+          "zone": "Mymensingh Sadar",
+          "address": "Mymensingh City Corporation, Mymensingh Sadar",
+          "openingPaid": 15000,
+          "due": 0,
+          "nominees": [
+            {
+              "name": "vvvvv",
+              "relation": "hhhh",
+              "nid": "",
+              "percentage": 100
+            }
+          ],
+          "division": "Mymensingh Sadar"
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 19:38:25"
+    },
+    {
+      "id": "LOG-1795527440286-745",
+      "actionType": "UPDATE_MEMBER",
+      "details": "Updated member Mahmudul Hassan Fahad (202401) [Phone: 01700000000, Blood: -] — 0 field(s) modified.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad"
+      },
+      "snapshot": {
+        "kind": "MEMBER_EDIT",
+        "data": {
+          "id": "202401",
+          "name": "Mahmudul Hassan Fahad",
+          "bloodGroup": "",
+          "password": "fahad9090",
+          "role": "ADMIN",
+          "phone": "01700000000",
+          "email": "sigmafuturefoundation@gmail.com",
+          "zone": "Mymensingh Sadar",
+          "address": "Mymensingh City Corporation, Mymensingh Sadar",
+          "openingPaid": 15000,
+          "due": 0,
+          "nominees": [
+            {
+              "name": "vvvvv",
+              "relation": "hhhh",
+              "nid": "",
+              "percentage": 100
+            }
+          ],
+          "division": "Mymensingh Sadar"
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 19:37:20"
+    },
+    {
+      "id": "LOG-1795527360876-835",
+      "actionType": "LOGIN",
+      "details": "Mahmudul Hassan Fahad (202401) logged into Admin Portal.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad",
+        "Role": "ADMIN",
+        "division": "Mymensingh Sadar"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 19:36:00"
+    },
+    {
+      "id": "LOG-1795527345042-630",
+      "actionType": "UPDATE_MEMBER",
+      "details": "Updated member Mahmudul Hassan Fahad (202401) — 2 field(s) modified.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "division",
+          "before": "",
+          "after": "Mymensingh Sadar"
+        },
+        {
+          "field": "Opening Balance",
+          "before": "0",
+          "after": "15000"
+        }
+      ],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad"
+      },
+      "snapshot": {
+        "kind": "MEMBER_EDIT",
+        "data": {
+          "id": "202401",
+          "name": "Mahmudul Hassan Fahad",
+          "bloodGroup": "",
+          "password": "fahad9090",
+          "role": "ADMIN",
+          "phone": "01700000000",
+          "email": "sigmafuturefoundation@gmail.com",
+          "zone": "Mymensingh Sadar",
+          "address": "Mymensingh City Corporation, Mymensingh Sadar",
+          "openingPaid": 0,
+          "due": 0,
+          "nominees": [
+            {
+              "name": "vvvvv",
+              "relation": "hhhh",
+              "nid": "",
+              "percentage": 100
+            }
+          ]
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 19:35:45"
+    },
+    {
+      "id": "LOG-1795525150377-251",
+      "actionType": "DELETE_PAYMENT",
+      "details": "Deleted Advance payment log PAY-2026-000001 (Mahmudul Hassan Fahad, ৳5000).",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Deleted Payment ID": "PAY-2026-000001",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Type": "Advance",
+        "Amount": "৳ 5000",
+        "Status": "APPROVED"
+      },
+      "snapshot": {
+        "kind": "PAYMENT_DELETE",
+        "data": {
+          "id": "PAY-2026-000001",
+          "memberId": "202401",
+          "memberName": "Mahmudul Hassan Fahad",
+          "paymentType": "Advance",
+          "paymentMonth": "",
+          "advanceMonthsCount": 2,
+          "advanceMonthsList": "nov-dec2026",
+          "amount": 5000,
+          "receivedBy": "Director of Finance",
+          "notes": "",
+          "slipDate": "2026-11-24",
+          "slipFile": null,
+          "status": "APPROVED",
+          "submittedBy": "Mahmudul Hassan Fahad",
+          "submittedAt": "24/11/2026, 18:56:14"
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 18:59:10"
+    },
+    {
+      "id": "LOG-1795525089322-220",
+      "actionType": "UPDATE_MEMBER",
+      "details": "Updated member Mahmudul Hassan Fahad (202401) — 1 field(s) modified.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "Due",
+          "before": "16500",
+          "after": "0"
+        }
+      ],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad"
+      },
+      "snapshot": {
+        "kind": "MEMBER_EDIT",
+        "data": {
+          "id": "202401",
+          "name": "Mahmudul Hassan Fahad",
+          "bloodGroup": "",
+          "password": "fahad9090",
+          "role": "ADMIN",
+          "phone": "01700000000",
+          "email": "sigmafuturefoundation@gmail.com",
+          "zone": "Mymensingh Sadar",
+          "address": "Mymensingh City Corporation, Mymensingh Sadar",
+          "openingPaid": 0,
+          "due": 16500,
+          "nominees": [
+            {
+              "name": "vvvvv",
+              "relation": "hhhh",
+              "nid": "",
+              "percentage": 100
+            }
+          ]
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 18:58:09"
+    },
+    {
+      "id": "LOG-1795525031167-811",
+      "actionType": "LOGIN",
+      "details": "Mahmudul Hassan Fahad (202401) logged into Admin Portal.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad",
+        "Role": "ADMIN",
+        "division": "N/A"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:57:11"
+    },
+    {
+      "id": "LOG-1795524982811-440",
+      "actionType": "PAYMENT_STATUS",
+      "details": "Marked Advance payment PAY-2026-000001 (Mahmudul Hassan Fahad) as APPROVED.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "Status",
+          "before": "PENDING",
+          "after": "APPROVED"
+        }
+      ],
+      "meta": {
+        "Payment ID": "PAY-2026-000001",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Type": "Advance",
+        "Amount": "৳ 5000"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:56:22"
+    },
+    {
+      "id": "LOG-1795524974760-116",
+      "actionType": "RECORD_ADVANCE",
+      "details": "Recorded Advance payment PAY-2026-000001 of ৳5000 for Mahmudul Hassan Fahad (202401) [2m: nov-dec2026].",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Payment ID": "PAY-2026-000001",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Payment Type": "Advance",
+        "Amount": "৳ 5000",
+        "Receiver": "Director of Finance",
+        "Date": "2026-11-24",
+        "Advance Months": "2 Month(s)",
+        "Which Months": "nov-dec2026"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:56:14"
+    },
+    {
+      "id": "LOG-1795524771248-69",
+      "actionType": "DELETE_PAYMENT",
+      "details": "Deleted Monthly payment log PAY-2026-000002 (Mahmudul Hassan Fahad, ৳15000).",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Deleted Payment ID": "PAY-2026-000002",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Type": "Monthly",
+        "Amount": "৳ 15000",
+        "Status": "APPROVED"
+      },
+      "snapshot": {
+        "kind": "PAYMENT_DELETE",
+        "data": {
+          "id": "PAY-2026-000002",
+          "memberId": "202401",
+          "memberName": "Mahmudul Hassan Fahad",
+          "paymentType": "Monthly",
+          "paymentMonth": "December 2026",
+          "advanceMonthsCount": null,
+          "advanceMonthsList": "",
+          "amount": 15000,
+          "receivedBy": "Bank Account",
+          "notes": "",
+          "slipDate": "2026-11-24",
+          "slipFile": null,
+          "status": "APPROVED",
+          "submittedBy": "Mahmudul Hassan Fahad",
+          "submittedAt": "24/11/2026, 18:51:04"
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 18:52:51"
+    },
+    {
+      "id": "LOG-1795524765337-556",
+      "actionType": "DELETE_PAYMENT",
+      "details": "Deleted Monthly payment log PAY-2026-000001 (Mahmudul Hassan Fahad, ৳1500).",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Deleted Payment ID": "PAY-2026-000001",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Type": "Monthly",
+        "Amount": "৳ 1500",
+        "Status": "APPROVED"
+      },
+      "snapshot": {
+        "kind": "PAYMENT_DELETE",
+        "data": {
+          "id": "PAY-2026-000001",
+          "memberId": "202401",
+          "memberName": "Mahmudul Hassan Fahad",
+          "paymentType": "Monthly",
+          "paymentMonth": "November 2026",
+          "advanceMonthsCount": null,
+          "advanceMonthsList": "",
+          "amount": 1500,
+          "receivedBy": "Bank Account",
+          "notes": "",
+          "slipDate": "2026-11-24",
+          "slipFile": null,
+          "status": "APPROVED",
+          "submittedBy": "Mahmudul Hassan Fahad",
+          "submittedAt": "24/11/2026, 18:49:30"
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 18:52:45"
+    },
+    {
+      "id": "LOG-1795524690018-55",
+      "actionType": "LOGIN",
+      "details": "Mahmudul Hassan Fahad (202401) logged into Admin Portal.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad",
+        "Role": "ADMIN",
+        "division": "N/A"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:51:30"
+    },
+    {
+      "id": "LOG-1795524673058-749",
+      "actionType": "PAYMENT_STATUS",
+      "details": "Marked Monthly payment PAY-2026-000002 (Mahmudul Hassan Fahad) as APPROVED.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "Status",
+          "before": "PENDING",
+          "after": "APPROVED"
+        },
+        {
+          "field": "Member Due",
+          "before": "৳ 0",
+          "after": "৳ 0"
+        }
+      ],
+      "meta": {
+        "Payment ID": "PAY-2026-000002",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Type": "Monthly",
+        "Amount": "৳ 15000"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:51:13"
+    },
+    {
+      "id": "LOG-1795524664462-809",
+      "actionType": "RECORD_PAYMENT",
+      "details": "Recorded Monthly payment PAY-2026-000002 of ৳15000 for Mahmudul Hassan Fahad (202401) [December 2026].",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Payment ID": "PAY-2026-000002",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Payment Type": "Monthly",
+        "Amount": "৳ 15000",
+        "Receiver": "Bank Account",
+        "Date": "2026-11-24",
+        "Payment Month": "December 2026"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:51:04"
+    },
+    {
+      "id": "LOG-1795524575402-42",
+      "actionType": "PAYMENT_STATUS",
+      "details": "Marked Monthly payment PAY-2026-000001 (Mahmudul Hassan Fahad) as APPROVED.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "Status",
+          "before": "PENDING",
+          "after": "APPROVED"
+        },
+        {
+          "field": "Member Due",
+          "before": "৳ 0",
+          "after": "৳ 0"
+        }
+      ],
+      "meta": {
+        "Payment ID": "PAY-2026-000001",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Type": "Monthly",
+        "Amount": "৳ 1500"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:49:35"
+    },
+    {
+      "id": "LOG-1795524570157-254",
+      "actionType": "RECORD_PAYMENT",
+      "details": "Recorded Monthly payment PAY-2026-000001 of ৳1500 for Mahmudul Hassan Fahad (202401) [November 2026].",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Payment ID": "PAY-2026-000001",
+        "Member": "Mahmudul Hassan Fahad (202401)",
+        "Payment Type": "Monthly",
+        "Amount": "৳ 1500",
+        "Receiver": "Bank Account",
+        "Date": "2026-11-24",
+        "Payment Month": "November 2026"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:49:30"
+    },
+    {
+      "id": "LOG-1795524549019-60",
+      "actionType": "UPDATE_MEMBER",
+      "details": "Updated member Mahmudul Hassan Fahad (202401) — 1 field(s) modified.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "Opening Balance",
+          "before": "15000",
+          "after": "0"
+        }
+      ],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad"
+      },
+      "snapshot": {
+        "kind": "MEMBER_EDIT",
+        "data": {
+          "id": "202401",
+          "name": "Mahmudul Hassan Fahad",
+          "bloodGroup": "",
+          "password": "fahad9090",
+          "role": "ADMIN",
+          "phone": "01700000000",
+          "email": "sigmafuturefoundation@gmail.com",
+          "zone": "Mymensingh Sadar",
+          "address": "Mymensingh City Corporation, Mymensingh Sadar",
+          "openingPaid": 15000,
+          "due": 0,
+          "nominees": [
+            {
+              "name": "vvvvv",
+              "relation": "hhhh",
+              "nid": "",
+              "percentage": 100
+            }
+          ]
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 18:49:09"
+    },
+    {
+      "id": "LOG-1795524513811-418",
+      "actionType": "LOGIN",
+      "details": "Mahmudul Hassan Fahad (202401) logged into Admin Portal.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad",
+        "Role": "ADMIN",
+        "division": "N/A"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:48:33"
+    },
+    {
+      "id": "LOG-1795523623654-794",
+      "actionType": "LOGIN",
+      "details": "Mahmudul Hassan Fahad (202401) logged into Admin Portal.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad",
+        "Role": "ADMIN",
+        "division": "N/A"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:33:43"
+    },
+    {
+      "id": "LOG-1795523605057-499",
+      "actionType": "UPDATE_MEMBER",
+      "details": "Updated member Mahmudul Hassan Fahad (202401) — 2 field(s) modified.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "Opening Balance",
+          "before": "0",
+          "after": "15000"
+        },
+        {
+          "field": "Nominees",
+          "before": "None",
+          "after": "vvvvv (hhhh, 100%)"
+        }
+      ],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad"
+      },
+      "snapshot": {
+        "kind": "MEMBER_EDIT",
+        "data": {
+          "id": "202401",
+          "name": "Mahmudul Hassan Fahad",
+          "bloodGroup": "",
+          "password": "fahad9090",
+          "role": "ADMIN",
+          "phone": "01700000000",
+          "email": "sigmafuturefoundation@gmail.com",
+          "zone": "Mymensingh Sadar",
+          "address": "Mymensingh City Corporation, Mymensingh Sadar",
+          "openingPaid": 0,
+          "due": 0,
+          "nominees": []
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 18:33:25"
+    },
+    {
+      "id": "LOG-1795523488608-997",
+      "actionType": "DELETE_COMMITTEE",
+      "details": "Deleted committee \"Executive comitte\".",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Deleted Committee": "Executive comitte"
+      },
+      "snapshot": {
+        "kind": "COMMITTEE_DELETE",
+        "data": {
+          "id": "COM-1795523466347",
+          "name": "Executive comitte",
+          "session": "2026-2027",
+          "desc": "",
+          "members": []
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 18:31:28"
+    },
+    {
+      "id": "LOG-1795523466347-341",
+      "actionType": "CREATE_COMMITTEE",
+      "details": "Created committee \"Executive comitte\".",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Committee Name": "Executive comitte",
+        "Session": "2026-2027"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:31:06"
+    },
+    {
+      "id": "LOG-1795523281275-752",
+      "actionType": "DELETE_MEMBER",
+      "details": "Deleted member Kamal Hossain (202402).",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Deleted Member ID": "202402",
+        "Deleted Name": "Kamal Hossain",
+        "Opening Balance": "৳ 1200",
+        "Due": "৳ 0"
+      },
+      "snapshot": {
+        "kind": "MEMBER_DELETE",
+        "data": {
+          "id": "202402",
+          "name": "Kamal Hossain",
+          "bloodGroup": "A-",
+          "password": "sigma123",
+          "role": "MEMBER",
+          "phone": "01705398647",
+          "email": "ashrafulislam808077@gmail.com",
+          "zone": "mymensing",
+          "address": "Town Hall Road, Mymensingh",
+          "openingPaid": 1200,
+          "due": 0,
+          "nominees": [
+            {
+              "name": "pollob",
+              "relation": "brother",
+              "nid": "",
+              "percentage": 100
+            }
+          ]
+        }
+      },
+      "restored": false,
+      "time": "24/11/2026, 18:28:01"
+    },
+    {
+      "id": "LOG-1795522964938-919",
+      "actionType": "LOGIN",
+      "details": "Mahmudul Hassan Fahad (202401) logged into Admin Portal.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad",
+        "Role": "ADMIN",
+        "division": "N/A"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:22:44"
+    },
+    {
+      "id": "LOG-1795522789844-101",
+      "actionType": "LOGIN",
+      "details": "Mahmudul Hassan Fahad (202401) logged into Admin Portal.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad",
+        "Role": "ADMIN",
+        "division": "N/A"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:19:49"
+    },
+    {
+      "id": "LOG-1795522338085-810",
+      "actionType": "LOGIN",
+      "details": "Mahmudul Hassan Fahad (202401) logged into Admin Portal.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad",
+        "Role": "ADMIN",
+        "Zone": "Mymensingh Sadar"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 18:12:18"
+    },
+    {
+      "id": "LOG-1795520251032-903",
+      "actionType": "ADD_MEMBER",
+      "details": "Added member Kamal Hossain (202402) [A-].",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202402",
+        "Name": "Kamal Hossain",
+        "Blood Group": "A-",
+        "Phone": "01705398647",
+        "Zone": "mymensing",
+        "Opening Balance": "৳ 1200",
+        "Opening Due": "৳ 0"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 17:37:31"
+    },
+    {
+      "id": "LOG-1795519839396-290",
+      "actionType": "CHANGE_PASSWORD",
+      "details": "Password updated for member Mahmudul Hassan Fahad (202401).",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [
+        {
+          "field": "Password",
+          "before": "********",
+          "after": "******** (Updated)"
+        }
+      ],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 17:30:39"
+    },
+    {
+      "id": "LOG-1795519811102-837",
+      "actionType": "LOGIN",
+      "details": "Mahmudul Hassan Fahad (202401) logged into Admin Portal.",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "changes": [],
+      "meta": {
+        "Member ID": "202401",
+        "Member Name": "Mahmudul Hassan Fahad",
+        "Role": "ADMIN",
+        "Zone": "Mymensingh Sadar"
+      },
+      "snapshot": null,
+      "restored": false,
+      "time": "24/11/2026, 17:30:11"
+    }
+  ],
+  "appliedDueMonths": []
+}

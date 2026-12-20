@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "id": "202401",
+      "name": "Md. Ashraful Islam Pollob",
+      "role": "admin",
+      "phone": "01700000001",
+      "bloodGroup": "O+",
+      "zone": "Mymensingh Sadar",
+      "monthlyAmount": 500,
+      "yearlyAmount": 6000,
+      "openingBalance": 0,
+      "advanceBalance": 0,
+      "dueAmount": 0,
+      "appliedDueMonths": [],
+      "status": "active",
+      "createdAt": "2024-01-01"
+    }
+  ],
+  "payments": [],
+  "expenses": [],
+  "activityLogs": []
+}
