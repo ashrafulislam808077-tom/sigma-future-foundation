@@ -517,7 +517,12 @@
 
     <!-- ADMIN / MEMBER PANEL -->
     <div id="portal-app" class="hidden h-screen overflow-hidden">
-        <aside id="adminSidebar" class="fixed md:static inset-y-0 left-0 z-40 w-64 bg-white border-r border-gray-200 flex flex-col justify-between -translate-x-full md:translate-x-0 transition-transform duration-200">
+<div id="mobileSidebarOverlay"
+     onclick="toggleMobileSidebar(false)"
+     class="fixed inset-0 bg-black/50 z-30 hidden md:hidden transition-opacity"></div>
+
+<aside id="adminSidebar"
+       class="fixed inset-y-0 left-0 z-40 w-64 bg-white border-r border-gray-200 flex flex-col transform -translate-x-full transition-transform duration-200 ease-in-out md:static md:translate-x-0">
             <div class="overflow-y-auto">
                 <div class="theme-green text-white p-4 flex items-center gap-3">
                     <div class="w-10 h-10 rounded-full bg-white p-0.5 overflow-hidden flex items-center justify-center border-2 border-yellow-400 shrink-0 shadow">
@@ -535,14 +540,23 @@
         </aside>
 
         <div class="flex-1 flex flex-col overflow-hidden">
-            <header class="theme-green text-white px-6 py-3 flex justify-between items-center shadow-sm">
-                <span id="headerTitle" class="font-semibold text-lg">Control Panel</span>
-                <div class="flex items-center gap-2">
-                    <button onclick="openChangePasswordModal()" class="bg-yellow-500 hover:bg-yellow-600 text-green-950 text-xs px-3 py-1.5 rounded font-bold shadow"><i class="fa-solid fa-key mr-1"></i> Change Password</button>
-                    <button onclick="backToHome()" class="bg-red-600 hover:bg-red-700 text-white text-xs px-3 py-1.5 rounded font-semibold">Logout</button>
-                </div>
-            </header>
-
+<header class="theme-green text-white px-6 py-3 flex justify-between items-center shadow-sm">
+  <div class="flex items-center gap-2">
+    <button type="button"
+            onclick="toggleMobileSidebar()"
+            class="md:hidden inline-flex items-center justify-center px-2 py-1 rounded bg-white/15 text-white hover:bg-white/25 text-sm"
+            aria-label="Menu">☰</button>
+    <button type="button"
+            onclick="handleSmartBack()"
+            class="md:hidden inline-flex items-center justify-center px-2 py-1 rounded bg-white/15 text-white hover:bg-white/25 text-sm"
+            aria-label="Back">←</button>
+    <span id="headerTitle" class="font-semibold text-lg">Control Panel</span>
+  </div>
+  <div class="flex items-center gap-2">
+    <button onclick="openChangePasswordModal()" class="bg-yellow-500 hover:bg-yellow-600 text-green-950 text-xs px-3 py-1.5 rounded font-semibold">Change Password</button>
+    <button onclick="backToHome()" class="bg-red-600 hover:bg-red-700 text-white text-xs px-3 py-1.5 rounded font-semibold">Back to Home</button>
+  </div>
+</header>
             <main class="flex-1 overflow-y-auto p-6">
                 <!-- DASHBOARD -->
                 <div id="view-dashboard" class="hidden space-y-6">
