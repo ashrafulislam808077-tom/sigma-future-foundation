@@ -98,6 +98,10 @@
             #receiptModal .print\:hidden { display: none !important; }
         }
     </style>
+      html, body, #portal-app, main {
+    overscroll-behavior-y: none !important;
+  }
+
 </head>
 <body class="h-screen overflow-hidden">
 <!-- WEBSITE ENTRY GATEWAY (SIGN IN / SIGN UP -> LANDING PAGE) -->
@@ -514,7 +518,7 @@
 
     <!-- ADMIN / MEMBER PANEL -->
     <div id="portal-app" class="hidden h-screen overflow-hidden">
-        <aside class="w-64 bg-white border-r border-gray-200 flex flex-col justify-between hidden md:flex">
+        <aside id="adminSidebar" class="fixed md:static inset-y-0 left-0 z-40 w-64 bg-white border-r border-gray-200 flex flex-col justify-between -translate-x-full md:translate-x-0 transition-transform duration-200">
             <div class="overflow-y-auto">
                 <div class="theme-green text-white p-4 flex items-center gap-3">
                     <div class="w-10 h-10 rounded-full bg-white p-0.5 overflow-hidden flex items-center justify-center border-2 border-yellow-400 shrink-0 shadow">
