@@ -517,6 +517,7 @@
 
     <!-- ADMIN / MEMBER PANEL -->
     <div id="portal-app" class="hidden h-screen overflow-hidden">
+
 <div id="mobileSidebarOverlay"
      onclick="toggleMobileSidebar(false)"
      class="fixed inset-0 bg-black/50 z-30 hidden md:hidden transition-opacity"></div>
@@ -4590,6 +4591,46 @@ async function saveGalleryPhoto(e) {
             }
             loadSiteUsers();
         });
+        window.toggleMobileSidebar = function (forceState) {
+  const sidebar = document.getElementById('adminSidebar');
+  const overlay = document.getElementById('mobileSidebarOverlay');
+  if (!sidebar) return;
+
+  const isClosed =
+    sidebar.classList.contains('-translate-x-full') ||
+    sidebar.classList.contains('hidden');
+  const shouldOpen = typeof forceState === 'boolean' ? forceState : isClosed;
+
+  if (shouldOpen) {
+    sidebar.classList.remove('hidden', '-translate-x-full');
+    sidebar.classList.add('translate-x-0', 'fixed', 'inset-y-0', 'left-0', 'z-40');
+    if (overlay) overlay.classList.remove('hidden');
+  } else {
+    sidebar.classList.add('-translate-x-full');
+    sidebar.classList.remove('translate-x-0');
+    if (overlay) overlay.classList.add('hidden');
+  }
+};
+
+window.handleSmartBack = function () {
+  const sidebar = document.getElementById('adminSidebar');
+  if (
+    sidebar &&
+    !sidebar.classList.contains('-translate-x-full') &&
+    !sidebar.classList.contains('hidden') &&
+    window.innerWidth < 768
+  ) {
+    window.toggleMobileSidebar(false);
+    return;
+  }
+  if (typeof window.backToHome === 'function') {
+    window.backToHome();
+  } else if (typeof backToHome === 'function') {
+    backToHome();
+  } else {
+    history.back();
+  }
+};
     </script>
 </body>
 </html>
