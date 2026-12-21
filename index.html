@@ -4611,6 +4611,16 @@ async function saveGalleryPhoto(e) {
     if (overlay) overlay.classList.add('hidden');
   }
 };
+window.__panelViewHistory = window.__panelViewHistory || [];
+window.__isRestoringPanelView = false;
+
+window.recordPanelView = function (viewId) {
+  if (!viewId || window.__isRestoringPanelView) return;
+  const stack = window.__panelViewHistory;
+if (stack[stack.length - 1] !== viewId) {
+    stack.push(viewId);
+  }
+};
 
 window.handleSmartBack = function () {
   const sidebar = document.getElementById('adminSidebar');
@@ -4623,6 +4633,35 @@ window.handleSmartBack = function () {
     window.toggleMobileSidebar(false);
     return;
   }
+
+  const stack = window.__panelViewHistory || [];
+  if (stack.length > 1) {
+    stack.pop();
+    const prevView = stack[stack.length - 1];
+    window.__isRestoringPanelView = true;
+
+    if (typeof window.switchView === 'function') {
+      window.switchView(prevView);
+    } else if (typeof window.showView === 'function') {
+      window.showView(prevView);
+    } else if (typeof window.openTab === 'function') {
+      window.openTab(prevView);
+    } else {
+      history.back();
+    }
+
+    setTimeout(() => {
+      window.__isRestoringPanelView = false;
+    }, 50);
+    return;
+  }
+
+  const dash = document.getElementById('view-dashboard');
+  if (typeof window.switchView === 'function' && dash && dash.classList.contains('hidden')) {
+    window.switchView('dashboard');
+    return;
+  }
+
   if (typeof window.backToHome === 'function') {
     window.backToHome();
   } else if (typeof backToHome === 'function') {
