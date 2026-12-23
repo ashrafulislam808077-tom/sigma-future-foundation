@@ -2273,9 +2273,7 @@
             } catch (_) {
                 alert('Storage limit reached! Try uploading a smaller photo.');
             }
-        }
-        async function saveGalleryPhoto(e) {
-async function saveGalleryPhoto(e) {
+        }async function saveGalleryPhoto(e) {
     e.preventDefault();
     const title = document.getElementById('galTitleInput').value.trim();
     const type = document.getElementById('galTypeInput').value;
@@ -2313,18 +2311,17 @@ async function saveGalleryPhoto(e) {
                 alert(data.message || 'Failed to upload gallery images.');
                 return;
             }
-        } else {
-            const imageData = await readFileAsDataUrl(null);
-            galleryPhotosData.unshift({
-                id: `GAL-${Date.now()}`,
-                title,
-                type,
-                date,
-                caption,
-                imageData
-            });
-            saveLocalGalleryPhotos();
-        }
+ } else {
+    galleryPhotosData.unshift({
+        id: `GAL-${Date.now()}`,
+        title,
+        type,
+        date,
+        caption,
+        imageData: null
+    });
+    saveLocalGalleryPhotos();
+}
 
         document.getElementById('galTitleInput').value = '';
         document.getElementById('galCaptionInput').value = '';
@@ -2334,8 +2331,6 @@ async function saveGalleryPhoto(e) {
         alert('Failed to upload gallery image.');
     }
 }
-
-        }
 
         function deleteGalleryPhoto(id) {
             if (!confirm('Remove this photo from gallery?')) return;
