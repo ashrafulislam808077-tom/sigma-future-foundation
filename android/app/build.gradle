@@ -1,0 +1,32 @@
+plugins {
+    id "com.android.application"
+}
+
+def websiteUrl = project.findProperty("websiteUrl")
+if (!websiteUrl) {
+    throw new GradleException("Set the live site URL with -PwebsiteUrl=https://your-domain")
+}
+
+def parsedWebsiteUrl = new java.net.URI(websiteUrl.toString())
+if (parsedWebsiteUrl.scheme != "https" || !parsedWebsiteUrl.host) {
+    throw new GradleException("websiteUrl must be a complete HTTPS URL")
+}
+
+android {
+    namespace "org.sigmafuture.foundation"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "org.sigmafuture.foundation"
+        minSdk 23
+        targetSdk 35
+        versionCode 1
+        versionName "1.0"
+        resValue "string", "website_url", websiteUrl.toString()
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+}
