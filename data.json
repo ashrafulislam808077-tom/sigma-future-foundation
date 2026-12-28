@@ -1700,6 +1700,51 @@
   ],
   "loginLogs": [
     {
+      "id": "LOGIN-1798465787190",
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "Mymensingh",
+      "zone": "Mymensingh",
+      "role": "ADMIN",
+      "loginTime": "28/12/2026, 19:49:47"
+    },
+    {
+      "id": "LOGIN-1798465757381",
+      "memberId": "202426",
+      "memberName": "Md.Al-Amin Hossain Hridoy",
+      "division": "Mymensingh",
+      "zone": "Mymensingh",
+      "role": "MEMBER",
+      "loginTime": "28/12/2026, 19:49:17"
+    },
+    {
+      "id": "LOGIN-1798465456719",
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "Mymensingh",
+      "zone": "Mymensingh",
+      "role": "ADMIN",
+      "loginTime": "28/12/2026, 19:44:16"
+    },
+    {
+      "id": "LOGIN-1798465428976",
+      "memberId": "202426",
+      "memberName": "Md.Al-Amin Hossain Hridoy",
+      "division": "Mymensingh",
+      "zone": "Mymensingh",
+      "role": "MEMBER",
+      "loginTime": "28/12/2026, 19:43:48"
+    },
+    {
+      "id": "LOGIN-1798465164664",
+      "memberId": "202426",
+      "memberName": "Md.Al-Amin Hossain Hridoy",
+      "division": "Mymensingh",
+      "zone": "Mymensingh",
+      "role": "MEMBER",
+      "loginTime": "28/12/2026, 19:39:24"
+    },
+    {
       "id": "LOGIN-1798464826409",
       "memberId": "202401",
       "memberName": "Mahmudul Hassan Fahad",
@@ -3186,6 +3231,43 @@
     }
   ],
   "activityLogs": [
+    {
+      "id": "LOG-1798465575494-895",
+      "actionType": "EDIT_MEMBER",
+      "details": "Edited member Md.Al-Amin Hossain Hridoy (202426) - 0 field(s) updated",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "time": "28/12/2026, 19:46:15",
+      "changes": [],
+      "meta": null,
+      "snapshot": {
+        "type": "member_edit",
+        "data": {
+          "id": "202426",
+          "name": "Md.Al-Amin Hossain Hridoy",
+          "bloodGroup": "A+",
+          "password": "sigma123",
+          "role": "MEMBER",
+          "phone": "01876061984",
+          "email": "alaminhossainhridoy00@gmail.com",
+          "division": "Mymensingh",
+          "zone": "Mymensingh",
+          "address": "Bajitpur,Hajibari.Somvugonj.",
+          "openingPaid": 27500,
+          "due": 1500,
+          "nominees": [
+            {
+              "name": "Jannatul Ferdous",
+              "relation": "Wife",
+              "nid": "",
+              "percentage": 100
+            }
+          ],
+          "adminPassword": ""
+        }
+      },
+      "restored": false
+    },
     {
       "id": "LOG-1798464156694-871",
       "actionType": "UPDATE_PAYMENT_STATUS",
