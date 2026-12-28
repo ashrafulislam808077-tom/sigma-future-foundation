@@ -127,7 +127,7 @@
       "zone": "Mymensingh",
       "address": "Gofaguri,Birampur Vatipara,Trisal.",
       "openingPaid": 27500,
-      "due": 1500,
+      "due": 0,
       "nominees": [
         {
           "name": "Md.Asraful Islam",
@@ -426,7 +426,7 @@
       "zone": "Mymensingh",
       "address": "Shaldia,Khaliyajhuri,Netrokona.",
       "openingPaid": 27500,
-      "due": 1500,
+      "due": 0,
       "nominees": [
         {
           "name": "Titu Sarker",
@@ -495,7 +495,7 @@
       "zone": "Mymensingh",
       "address": "Bashtola ,Tarakanda.",
       "openingPaid": 32000,
-      "due": 1500,
+      "due": 0,
       "nominees": [
         {
           "name": "Layli Akter",
@@ -541,7 +541,7 @@
       "zone": "Mymensingh",
       "address": "Mojhompur,Mymensingh.",
       "openingPaid": 32000,
-      "due": 1500,
+      "due": 0,
       "nominees": [
         {
           "name": "Anowara Akter Eti",
@@ -969,7 +969,7 @@
       "notes": "Fahad Mustafizur Shakur\r\n3317501017438\r\nBusiness Branch, Mymensingh-Ganginapar.",
       "slipDate": "2026-12-19",
       "slipFile": "",
-      "status": "PENDING",
+      "status": "APPROVED",
       "submittedBy": "Mahmudul Hassan Fahad",
       "submittedAt": "19/12/2026, 19:01:49"
     },
@@ -986,7 +986,7 @@
       "notes": "Fahad Mustafizur Shakur\r\n3317501017438\r\nBusiness Branch, Mymensingh-Ganginapar.",
       "slipDate": "2026-12-19",
       "slipFile": "",
-      "status": "PENDING",
+      "status": "APPROVED",
       "submittedBy": "Mahmudul Hassan Fahad",
       "submittedAt": "19/12/2026, 19:01:11"
     },
@@ -1003,7 +1003,7 @@
       "notes": "Fahad Mustafizur Shakur\r\n3317501017438\r\nBusiness Branch, Mymensingh-Ganginapar.",
       "slipDate": "2026-12-19",
       "slipFile": "",
-      "status": "PENDING",
+      "status": "APPROVED",
       "submittedBy": "Mahmudul Hassan Fahad",
       "submittedAt": "19/12/2026, 19:00:53"
     },
@@ -1020,7 +1020,7 @@
       "notes": "Fahad Mustafizur Shakur\r\n3317501017438\r\nBusiness Branch, Mymensingh-Ganginapar.",
       "slipDate": "2026-12-19",
       "slipFile": "",
-      "status": "PENDING",
+      "status": "APPROVED",
       "submittedBy": "Mahmudul Hassan Fahad",
       "submittedAt": "19/12/2026, 19:00:32"
     },
@@ -1037,7 +1037,7 @@
       "notes": "Fahad Mustafizur Shakur\r\n3317501017438\r\nBusiness Branch, Mymensingh-Ganginapar.",
       "slipDate": "2026-12-19",
       "slipFile": "",
-      "status": "PENDING",
+      "status": "APPROVED",
       "submittedBy": "Mahmudul Hassan Fahad",
       "submittedAt": "19/12/2026, 19:00:04"
     },
@@ -1699,6 +1699,24 @@
     }
   ],
   "loginLogs": [
+    {
+      "id": "LOGIN-1798464013659",
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "Mymensingh",
+      "zone": "Mymensingh",
+      "role": "ADMIN",
+      "loginTime": "28/12/2026, 19:20:13"
+    },
+    {
+      "id": "LOGIN-1798463836086",
+      "memberId": "202401",
+      "memberName": "Mahmudul Hassan Fahad",
+      "division": "Mymensingh",
+      "zone": "Mymensingh",
+      "role": "ADMIN",
+      "loginTime": "28/12/2026, 19:17:16"
+    },
     {
       "id": "LOGIN-1797874554970",
       "memberId": "202401",
@@ -3159,6 +3177,96 @@
     }
   ],
   "activityLogs": [
+    {
+      "id": "LOG-1798464156694-871",
+      "actionType": "UPDATE_PAYMENT_STATUS",
+      "details": "Marked payment PAY-2026-000031 (Rashidul Islam Rana) as APPROVED",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "time": "28/12/2026, 19:22:36",
+      "changes": [
+        {
+          "field": "Status",
+          "before": "PENDING",
+          "after": "APPROVED"
+        }
+      ],
+      "meta": null,
+      "snapshot": null,
+      "restored": false
+    },
+    {
+      "id": "LOG-1798464151315-566",
+      "actionType": "UPDATE_PAYMENT_STATUS",
+      "details": "Marked payment PAY-2026-000030 (Md.Anower Hossain) as APPROVED",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "time": "28/12/2026, 19:22:31",
+      "changes": [
+        {
+          "field": "Status",
+          "before": "PENDING",
+          "after": "APPROVED"
+        }
+      ],
+      "meta": null,
+      "snapshot": null,
+      "restored": false
+    },
+    {
+      "id": "LOG-1798464146300-790",
+      "actionType": "UPDATE_PAYMENT_STATUS",
+      "details": "Marked payment PAY-2026-000029 (Md.Anower Hossain) as APPROVED",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "time": "28/12/2026, 19:22:26",
+      "changes": [
+        {
+          "field": "Status",
+          "before": "PENDING",
+          "after": "APPROVED"
+        }
+      ],
+      "meta": null,
+      "snapshot": null,
+      "restored": false
+    },
+    {
+      "id": "LOG-1798464141357-65",
+      "actionType": "UPDATE_PAYMENT_STATUS",
+      "details": "Marked payment PAY-2026-000028 (Mithun Sarker Mithu) as APPROVED",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "time": "28/12/2026, 19:22:21",
+      "changes": [
+        {
+          "field": "Status",
+          "before": "PENDING",
+          "after": "APPROVED"
+        }
+      ],
+      "meta": null,
+      "snapshot": null,
+      "restored": false
+    },
+    {
+      "id": "LOG-1798464132810-140",
+      "actionType": "UPDATE_PAYMENT_STATUS",
+      "details": "Marked payment PAY-2026-000027 (Mosharof Hosen Onik) as APPROVED",
+      "actorId": "202401",
+      "actorName": "Mahmudul Hassan Fahad",
+      "time": "28/12/2026, 19:22:12",
+      "changes": [
+        {
+          "field": "Status",
+          "before": "PENDING",
+          "after": "APPROVED"
+        }
+      ],
+      "meta": null,
+      "snapshot": null,
+      "restored": false
+    },
     {
       "id": "LOG-1797685370243-560",
       "actionType": "CREATE_PAYMENT",
